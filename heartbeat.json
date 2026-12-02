@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01 09:03",
-  "batches_managed": 224,
-  "batches_active_7d": 48,
-  "suppliers": 62,
+  "updated_at": "2026-12-02 08:30",
+  "batches_managed": 226,
+  "batches_active_7d": 68,
+  "suppliers": 65,
   "adyen_orders": 58,
-  "tests": 1562
+  "tests": 1567
 }
